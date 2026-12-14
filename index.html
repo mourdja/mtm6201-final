@@ -16,39 +16,80 @@
     <!-- The extra right space moves the menu farther left on wider screens -->
     <header class="siteHeader container-fluid d-flex align-items-center justify-content-between gap-3 px-4 pe-md-5 py-3">
       <!-- This link returns visitors to the home page when they choose the logo -->
-      <a class="brand" href="index.html">
-        <img src="images/pawsitive-futures-logo.png" alt="Pawsitive Futures">
+      <a class="brand text-reset text-decoration-none" href="index.html">
+        <img class="d-block" src="images/pawsitive-futures-logo.png" alt="Pawsitive Futures">
       </a>
       <!-- Nav tells assistive tools that these links move around the site -->
       <!-- Gap classes add space between links and more space on wider screens -->
       <nav class="d-flex gap-3 gap-md-5 me-md-4" aria-label="Main navigation">
-        <a href="index.html" aria-current="page">HOME</a>
-        <a href="adopt.html">Adopt</a>
-        <a href="about.html">About</a>
+        <a class="text-reset text-decoration-none" href="index.html" aria-current="page">HOME</a>
+        <a class="text-reset text-decoration-none" href="adopt.html">Adopt</a>
+        <a class="text-reset text-decoration-none" href="about.html">About</a>
       </nav>
     </header>
     <!-- Main holds the unique content for this page -->
     <!-- Container fluid uses the screen width and px 4 adds space at the sides -->
     <main class="container-fluid px-4" id="main-content">
-      <!-- This section groups the home introduction as one topic -->
+      <!-- Section marks the main home introduction as one named topic -->
       <!-- Row and g 3 add space while the columns stack on phones and split at md -->
-      <section class="row g-3 hero" aria-labelledby="heroTitle">
+      <section class="row g-3 hero mt-3" aria-labelledby="heroTitle">
         <!-- The p is a small page label and the h1 is the main page heading -->
         <!-- Mb 0 removes extra space so the row gap controls the distance -->
         <p class="pageLabel col-12 mb-0">HOME</p>
-        <h1 class="heroTitle col-12 mb-0" id="heroTitle">EVERY PAW DESERVES A HOME.</h1>
+        <h1 class="heroTitle col-12 mb-0 fw-normal lh-sm" id="heroTitle">EVERY PAW DESERVES A HOME.</h1>
         <!-- This p gives a short message under the main heading -->
+        <!-- Lh sm gives this text close line space so it stays easy to read -->
         <!-- Four columns for text and eight for the photo give the photo more room -->
-        <p class="heroCopy col-12 col-md-4 mb-0">A little love can change a life. Could yours be the home they’ve been waiting for?</p>
-        <!-- Picture lets me show a different photo at the tablet size -->
+        <p class="heroCopy col-12 col-md-4 mb-0 lh-sm">A little love can change a life. Could yours be the home they’ve been waiting for?</p>
+        <!-- Picture lets the browser choose a photo that fits the screen size -->
+        <!-- The browser picks a matching source and uses img when no source matches -->
         <picture class="heroImage col-12 col-md-8 d-block">
-          <source media="(min-width: 48rem) and (max-width: 64rem)" srcset="images/dog-and-kitten-photo-large.png">
-          <!-- This img fits its column and its alt text describes the photo -->
-          <img class="img-fluid w-100 d-block" src="images/home-hero.png" alt="A cat and a dog resting together in the grass">
+          <source media="(min-width: 64rem)" srcset="images/home-hero-desktop.png">
+          <source media="(min-width: 48rem)" srcset="images/dog-and-kitten-photo-large.png">
+          <!-- Object fit cover fills the image area and alt text describes the photo -->
+          <img class="img-fluid w-100 d-block object-fit-cover" src="images/home-hero.png" alt="A cat and a dog resting together in the grass">
         </picture>
         <!-- This anchor is used because it takes visitors to the adoption page -->
-        <a class="heroButton col-12 col-md-4 d-block py-2 text-center text-decoration-none" href="adopt.html">MEET OUR ANIMALS</a>
+        <a class="heroButton col-12 col-md-6 col-lg-4 d-block mx-md-auto mx-lg-0 px-3 py-2 text-center text-reset text-decoration-none" href="adopt.html">MEET OUR ANIMALS</a>
+      </section>
+      <!-- This section groups the pet stories under their own heading -->
+      <section class="friends mt-4 mx-2 mb-3 mt-md-5 mx-md-4" aria-labelledby="friendsTitle">
+        <p class="pageLabel mb-3">02 . MEET YOUR FRIEND</p>
+        <h2 class="friendsTitle mb-2 fw-normal" id="friendsTitle">LITTLE PAWS, BIG STORIES.</h2>
+        <p class="friendsCopy mb-0 lh-sm">Every animal has a story waiting for a new chapter</p>
+        <!-- Bootstrap keeps the pet cards side by side on all screen sizes -->
+        <div class="row g-4 petList mt-3 mt-md-5">
+          <!-- Picture lets the browser choose a photo for the screen size -->
+          <!-- Article keeps one pet's photo and details together -->
+          <article class="col-6 petCard">
+            <picture class="d-block">
+              <source media="(min-width: 64rem)" srcset="images/mimi-home-desktop.png">
+              <source media="(min-width: 36rem)" srcset="images/mimi-home-tablet.png">
+              <img class="img-fluid w-100 d-block rounded-5" src="images/mimi-home-mobile.png" alt="Mimi the tabby cat">
+            </picture>
+            <h3 class="petName mt-1 mb-0 fw-normal">MIMI</h3>
+            <p class="petAge mb-1 small">2 years old · Cat</p>
+            <a class="petLink d-block text-end text-reset font-monospace text-decoration-none" href="adopt.html">Meet Mimi <span class="ps-1" aria-hidden="true">→</span></a>
+          </article>
+          <article class="col-6 petCard">
+            <picture class="d-block">
+              <source media="(min-width: 64rem)" srcset="images/biscui-home-desktop.png">
+              <source media="(min-width: 36rem)" srcset="images/biscui-home-tablet.png">
+              <img class="img-fluid w-100 d-block rounded-5" src="images/biscui-home-mobile.png" alt="Biscui the brown dog at the beach">
+            </picture>
+            <h3 class="petName mt-1 mb-0 fw-normal">BISCUI</h3>
+            <p class="petAge mb-1 small">1 year old · Dog</p>
+            <a class="petLink d-block text-end text-reset font-monospace text-decoration-none" href="adopt.html">Meet Biscui <span class="ps-1" aria-hidden="true">→</span></a>
+          </article>
+        </div>
+        <a class="missionButton d-block mx-auto mt-3 mt-md-4 px-3 py-2 border text-center text-reset text-decoration-none" href="about.html">DISCOVER OUR MISSION</a>
       </section>
     </main>
+    <!-- Footer gives the site name and copyright in one semantic place -->
+    <footer class="siteFooter mx-2 mt-3 border-top mx-md-3 mt-md-4 pt-md-5 px-md-4 pb-md-3">
+      <p class="footerName mt-1 mb-0 font-monospace fw-bold">Pawsitive Future</p>
+      <!-- Small marks the copyright as supporting information -->
+      <small class="footerCopyright mt-3 d-block font-monospace">© 2026 Pawsitive Future.</small>
+    </footer>
   </body>
 </html>

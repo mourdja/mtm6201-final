@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About | Pawsitive Future</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/main.css">
+  </head>
+  <body>
+    <!-- I add this link so keyboard users can skip the menu -->
+    <a class="skipLink" href="#main-content">Skip to main content</a>
+    <!-- I copied this header from the Home page so all pages share the same menu -->
+    <!-- Container fluid fills the screen and flex keeps the logo and menu in one row -->
+    <header class="siteHeader container-fluid d-flex align-items-center justify-content-between gap-3 px-4 pe-md-5 py-3">
+      <a class="brand text-reset text-decoration-none" href="index.html">
+        <img class="d-block" src="images/pawsitive-futures-logo.png" alt="Pawsitive Futures">
+      </a>
+      <!-- Nav tells assistive tools that these links move around the site -->
+      <nav class="d-flex gap-3 gap-md-5 me-md-4" aria-label="Main navigation">
+        <a class="text-reset text-decoration-none" href="index.html">HOME</a>
+        <a class="text-reset text-decoration-none" href="adopt.html">Adopt</a>
+        <a class="text-reset text-decoration-none" href="about.html" aria-current="page">About</a>
+      </nav>
+    </header>
+    <!-- Main holds the unique content for this page -->
+    <main class="container-fluid px-4" id="main-content">
+      <!-- This section keeps the About introduction together -->
+      <section class="aboutIntro" aria-labelledby="aboutTitle">
+        <p class="pageLabel mb-3">ABOUT</p>
+        <h1 class="aboutTitle mb-1 fw-bold" id="aboutTitle">ABOUT Our Shelter</h1>
+        <p class="aboutTagline mb-3 fst-italic text-center text-lg-start ms-lg-5">A community dedicated to helping animals find a loving home</p>
+        <!-- Picture lets the browser choose a photo for the screen size -->
+        <!-- The browser picks a matching source and uses img when no source matches -->
+        <picture class="aboutImage d-block mx-auto">
+          <source media="(min-width: 64rem)" srcset="images/about-hero-desktop.png">
+          <source media="(min-width: 48rem)" srcset="images/about-hero-tablet.png">
+          <img class="img-fluid w-100 d-block rounded-5" src="images/about-hero-mobile.png" alt="A dog gently touching noses with a kitten">
+        </picture>
+      </section>
+      <!-- This section explains our mission and shares our impact -->
+      <section class="aboutMission mt-3 mt-md-5 mt-lg-n3" aria-labelledby="missionTitle">
+        <h2 class="missionTitle mb-2 fw-bold" id="missionTitle">Our Mission</h2>
+        <p class="missionCopy mb-3">To rescue, care for, and rehome animals in need, while promoting responsible pet ownership.</p>
+        <!-- Row and columns keep both impact numbers side by side -->
+        <div class="impactStats row g-0 align-items-center py-2 py-md-3 text-center">
+          <div class="col-6 border-end">
+            <div class="statCard mx-auto px-2 py-2 p-md-3 bg-white">
+              <p class="mb-0">500+</p>
+              <p class="mb-0">Animals adopted</p>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="statCard mx-auto px-2 py-2 p-md-3 bg-white">
+              <p class="mb-0">50+</p>
+              <p class="mb-0 fst-italic">Foster homes</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- This section lists the three ways the shelter helps animals -->
+      <section class="aboutHelp mt-3 mx-1 mb-5 mt-md-5 mx-md-0" aria-labelledby="helpTitle">
+        <h2 class="helpTitle mb-3 font-monospace fs-4 fs-md-2 fw-bold" id="helpTitle">How we help</h2>
+        <div class="helpList d-grid gap-3 gap-md-4 font-monospace">
+          <!-- Each article keeps one kind of help and its description together -->
+          <article class="helpCard p-3 p-lg-4">
+            <h3 class="helpName mb-0 small fw-bold">Rescue</h3>
+            <p class="helpText mb-0 small">We give animals in need a safe place to stay.</p>
+          </article>
+          <article class="helpCard p-3 p-lg-4">
+            <h3 class="helpName mb-0 small fw-bold">Care</h3>
+            <p class="helpText mb-0 small">We provide food, daily care, and the support each animal needs.</p>
+          </article>
+          <article class="helpCard p-3 p-lg-4">
+            <h3 class="helpName mb-0 small fw-bold">Adoption</h3>
+            <p class="helpText mb-0 small">We help each animal find a loving home that’s right for them.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <!--same for the footer I copied this  from the Home page so all pages share the same ending -->
+    <footer class="siteFooter mx-2 mt-3 border-top mx-md-3 mt-md-4 pt-md-5 px-md-4 pb-md-3">
+      <p class="footerName mt-1 mb-0 font-monospace fw-bold">Pawsitive Future</p>
+      <small class="footerCopyright mt-3 d-block font-monospace">© 2026 Pawsitive Future.</small>
+    </footer>
+  </body>
+</html>

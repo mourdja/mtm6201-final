@@ -154,3 +154,115 @@ a:focus-visible {
     left: 0;
   }
 }
+
+/* I keep this title smaller on phones so it fits the screen */
+.aboutTitle {
+  font-size: 1.4rem;
+}
+
+/* I use softer text and close lines so the subtitle stays light */
+.aboutTagline {
+  color: #a68d8d;
+  line-height: 1.2;
+}
+
+/* I change the photo width at each screen size to match the design */
+.aboutImage {
+  width: 100%;
+}
+
+/* This size makes the mission title stand out from its paragraph */
+.missionTitle {
+  font-size: 1.5rem;
+}
+
+/* This color makes the impact numbers stand out from the page */
+.impactStats {
+  background: #fae7f8;
+}
+
+/* I limit the white cards so the numbers stay easy to read */
+.statCard {
+  max-width: 8rem;
+  font-size: 0.75rem;
+}
+
+/* This background helps each way of helping stand out */
+.helpCard {
+  background: #fae7f8;
+}
+
+@media (min-width: 768px) {
+  .aboutIntro {
+    margin: 0 1rem;
+  }
+
+  .aboutTitle {
+    font-size: clamp(2rem, 4vw, 3rem);
+  }
+
+  .aboutTagline {
+    font-size: 1.1rem;
+  }
+
+  .aboutImage {
+    width: 85%;
+  }
+
+  .missionTitle {
+    font-size: 2.5rem;
+  }
+
+  .missionCopy {
+    font-size: 1.1rem;
+  }
+
+  .impactStats {
+    width: 90%;
+    margin: 1rem auto 0;
+  }
+
+  .statCard {
+    max-width: 10rem;
+    font-size: 0.9rem;
+  }
+
+  .helpName,
+  .helpText {
+    font-size: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .aboutIntro {
+    margin: 0 0.5rem;
+  }
+
+  .aboutTitle {
+    font-size: 3rem;
+  }
+
+  .aboutTagline {
+    margin-left: 3rem;
+    text-align: left !important;
+    font-size: 1.25rem;
+  }
+
+  .aboutImage {
+    width: 62%;
+  }
+
+  .missionTitle {
+    font-size: 2.5rem;
+  }
+
+  .missionCopy {
+    font-size: 1.1rem;
+  }
+
+  .impactStats {
+    width: 100%;
+    margin-top: 1rem;
+  }
+
+}

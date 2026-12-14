@@ -1,0 +1,114 @@
+/* I use one text color and font so the page feels consistent */
+body {
+  color: #876768;
+  font-family: Arial, sans-serif;
+}
+
+/* These position values hide the skip link until a keyboard user focuses it */
+.skipLink {
+  position: absolute;
+  top: -3rem;
+  left: 1rem;
+  padding: 0.5rem;
+  background: #fae7f8;
+  color: inherit;
+}
+
+.skipLink:focus {
+  top: 1rem;
+}
+
+/* I use relative position so the curved line stays with the header */
+.siteHeader {
+  position: relative;
+}
+
+/* AI prompt create a thin pink separator that curves upward like the design */
+.siteHeader::after {
+  content: "";
+  position: absolute;
+  right: 4%;
+  bottom: 0;
+  left: 1.5rem;
+  height: 2rem;
+  border-bottom: 1px solid #f3a5dc;
+  border-bottom-right-radius: 60% 100%;
+  pointer-events: none;
+}
+
+/* Block display removes an image gap and this width leaves room for the menu */
+.brand img {
+  display: block;
+  width: 5.5rem;
+}
+
+/* Inherit keeps menu links the same color as the page text */
+.siteHeader a {
+  color: inherit;
+}
+
+/* The outline shows keyboard users which link is selected */
+a:focus-visible {
+  outline: 2px solid #876768;
+  outline-offset: 3px;
+}
+
+/* This top space separates the hero from the header */
+.hero {
+  position: relative;
+  margin-top: 1rem;
+}
+
+/* The small size keeps the page label less important than the title */
+.pageLabel {
+  font-size: 0.75rem;
+}
+
+/* I use a clear title size with a normal weight and close line spacing */
+.heroTitle {
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+/* More line space makes longer text easier to read */
+.heroCopy {
+  line-height: 1.2;
+}
+
+/* The light pink background helps visitors notice the main action */
+.heroButton {
+  background: #fae7f8;
+  color: inherit;
+}
+
+@media (min-width: 768px) {
+  /* Bootstrap md starts at this width so these styles match its columns */
+  .brand img {
+    width: 8rem;
+  }
+
+  /* Larger menu text is easier to read on bigger screens */
+  .siteHeader nav {
+    font-size: 1.4rem;
+  }
+
+  /* The title grows with the screen but stops at a readable size */
+  .heroTitle {
+    font-size: clamp(2rem, 4vw, 3rem);
+  }
+
+  /* I place the button at the bottom of its column beside the photo */
+  .heroButton {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+  }
+
+  /* These settings crop the photo and soften its corners */
+  .heroImage img {
+    height: 100%;
+    border-radius: 2rem;
+    object-fit: cover;
+  }
+}

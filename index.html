@@ -4,8 +4,51 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Pawsitive Future</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="css/main.css">
   </head>
   <body>
+    <!-- I add this link so keyboard users can skip the menu -->
+    <a class="skipLink" href="#main-content">Skip to main content</a>
+    <!-- The header holds the logo and menu for the whole site -->
+    <!-- Container fluid fills the screen -->
+    <!-- Flex puts the logo and menu in one row and centers them with space between -->
+    <!-- The extra right space moves the menu farther left on wider screens -->
+    <header class="siteHeader container-fluid d-flex align-items-center justify-content-between gap-3 px-4 pe-md-5 py-3">
+      <!-- This link returns visitors to the home page when they choose the logo -->
+      <a class="brand" href="index.html">
+        <img src="images/pawsitive-futures-logo.png" alt="Pawsitive Futures">
+      </a>
+      <!-- Nav tells assistive tools that these links move around the site -->
+      <!-- Gap classes add space between links and more space on wider screens -->
+      <nav class="d-flex gap-3 gap-md-5 me-md-4" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">HOME</a>
+        <a href="adopt.html">Adopt</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+    <!-- Main holds the unique content for this page -->
+    <!-- Container fluid uses the screen width and px 4 adds space at the sides -->
+    <main class="container-fluid px-4" id="main-content">
+      <!-- This section groups the home introduction as one topic -->
+      <!-- Row and g 3 add space while the columns stack on phones and split at md -->
+      <section class="row g-3 hero" aria-labelledby="heroTitle">
+        <!-- The p is a small page label and the h1 is the main page heading -->
+        <!-- Mb 0 removes extra space so the row gap controls the distance -->
+        <p class="pageLabel col-12 mb-0">HOME</p>
+        <h1 class="heroTitle col-12 mb-0" id="heroTitle">EVERY PAW DESERVES A HOME.</h1>
+        <!-- This p gives a short message under the main heading -->
+        <!-- Four columns for text and eight for the photo give the photo more room -->
+        <p class="heroCopy col-12 col-md-4 mb-0">A little love can change a life. Could yours be the home they’ve been waiting for?</p>
+        <!-- Picture lets me show a different photo at the tablet size -->
+        <picture class="heroImage col-12 col-md-8 d-block">
+          <source media="(min-width: 48rem) and (max-width: 64rem)" srcset="images/dog-and-kitten-photo-large.png">
+          <!-- This img fits its column and its alt text describes the photo -->
+          <img class="img-fluid w-100 d-block" src="images/home-hero.png" alt="A cat and a dog resting together in the grass">
+        </picture>
+        <!-- This anchor is used because it takes visitors to the adoption page -->
+        <a class="heroButton col-12 col-md-4 d-block py-2 text-center text-decoration-none" href="adopt.html">MEET OUR ANIMALS</a>
+      </section>
+    </main>
   </body>
 </html>

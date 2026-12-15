@@ -266,3 +266,83 @@ a:focus-visible {
   }
 
 }
+
+/* I keep the adoption title smaller on phones */
+.adoptTitle {
+  font-size: 1.5rem;
+}
+
+.adoptHeroImage img {
+  aspect-ratio: 1.65;
+  object-fit: cover;
+}
+
+.adoptAnimals {
+  margin-top: 3rem;
+}
+
+.animalsTitle {
+  font-size: 2rem;
+}
+
+/* I limit card photos so they do not get too wide on desktop */
+.adoptCard picture {
+  max-width: 28rem;
+}
+
+.animalName,
+.animalAge {
+  font-size: 0.85rem;
+}
+
+@media (min-width: 768px) {
+  .adoptTitle {
+    font-size: 1.75rem;
+  }
+
+  .adoptHeroImage {
+    padding-left: 1rem;
+  }
+
+  .adoptAnimals {
+    margin: 2rem 1rem 0;
+  }
+
+  .animalsTitle {
+    margin-bottom: 1.5rem !important;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+  }
+
+  .adoptCard picture {
+    max-width: 22rem;
+  }
+
+  .animalName,
+  .animalAge {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .adoptHeroImage {
+    padding-left: 0;
+  }
+
+  .adoptHeroImage img {
+    aspect-ratio: 1.65;
+  }
+
+  .adoptAnimals {
+    margin: 1.5rem 2rem 0;
+  }
+
+  .animalsTitle {
+    margin-bottom: 1rem !important;
+    font-size: 2.5rem;
+    text-align: left !important;
+  }
+
+  .adoptCard picture {
+    max-width: 28rem;
+  }
+}

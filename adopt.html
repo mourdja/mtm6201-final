@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pets to Adopt | Pawsitive Future</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/main.css">
+  </head>
+  <body>
+    <!-- I add this link so keyboard users can skip the menu -->
+    <a class="skipLink" href="#main-content">Skip to main content</a>
+    <!-- I copied this header from the Home page so all pages share the same menu -->
+    <!-- Container fluid fills the screen and flex keeps the logo and menu in one row -->
+    <header class="siteHeader container-fluid d-flex align-items-center justify-content-between gap-3 px-4 pe-md-5 py-3">
+      <a class="brand text-reset text-decoration-none" href="index.html">
+        <img class="d-block" src="images/pawsitive-futures-logo.png" alt="Pawsitive Futures">
+      </a>
+      <!-- Nav tells assistive tools that these links move around the site -->
+      <nav class="d-flex gap-3 gap-md-5 me-md-4" aria-label="Main navigation">
+        <a class="text-reset text-decoration-none" href="index.html">HOME</a>
+        <a class="text-reset text-decoration-none" href="adopt.html" aria-current="page">Adopt</a>
+        <a class="text-reset text-decoration-none" href="about.html">About</a>
+      </nav>
+    </header>
+    <!-- Main holds the unique content for this page -->
+    <main class="container-fluid px-4" id="main-content">
+      <!-- This section introduces the animals that are ready for a home -->
+      <section class="adoptIntro row g-3 align-items-center mt-3" aria-labelledby="adoptTitle">
+        <div class="col-12 col-md-5 order-md-1">
+          <p class="pageLabel mb-3">Adopt</p>
+          <h1 class="adoptTitle mb-3 fw-normal" id="adoptTitle">Available for Adoption</h1>
+          <p class="mb-0">Find your next companion</p>
+        </div>
+        <!-- Picture lets the browser choose a photo for the screen size -->
+        <picture class="adoptHeroImage col-12 col-md-7 order-md-2 d-block">
+          <source media="(min-width: 64rem)" srcset="images/adoption-dogs-hero-desktop.png">
+          <source media="(min-width: 48rem)" srcset="images/adoption-dogs-hero-tablet.png">
+          <!-- The browser picks a matching source and uses img when no source matches -->
+          <img class="img-fluid w-100 d-block rounded-4" src="images/adoption-dogs-hero-mobile.png" alt="Two dogs running together outside">
+        </picture>
+      </section>
+      <!-- This section displays the pets and their ages -->
+      <section class="adoptAnimals" aria-labelledby="animalsTitle">
+        <h2 class="animalsTitle mb-3 fw-normal text-center" id="animalsTitle">Meet the Animals</h2>
+        <!-- Bootstrap keeps two animal cards in each row -->
+        <div class="row row-cols-2 g-3 g-md-4 adoptList">
+          <!-- Each article groups one pet photo and its details -->
+          <article class="col adoptCard">
+            <picture class="d-block">
+              <source media="(min-width: 64rem)" srcset="images/mimi-adopt-desktop.png">
+              <source media="(min-width: 48rem)" srcset="images/mimi-adopt-tablet.png">
+              <img class="img-fluid w-100 d-block rounded-4" src="images/mimi-adopt-mobile.png" alt="Mimi, a tabby cat with green eyes">
+            </picture>
+            <h3 class="animalName mt-2 mb-0 fw-normal">MIMI</h3>
+            <p class="animalAge mb-0">2 years old</p>
+          </article>
+          <article class="col adoptCard">
+            <picture class="d-block">
+              <source media="(min-width: 64rem)" srcset="images/biscui-adopt-desktop.png">
+              <source media="(min-width: 48rem)" srcset="images/biscui-adopt-tablet.png">
+              <img class="img-fluid w-100 d-block rounded-4" src="images/biscui-adopt-mobile.png" alt="Biscui, a brown dog at the beach">
+            </picture>
+            <h3 class="animalName mt-2 mb-0 fw-normal">BISCUI</h3>
+            <p class="animalAge mb-0">1 year old</p>
+          </article>
+          <article class="col adoptCard">
+            <picture class="d-block">
+              <source media="(min-width: 64rem)" srcset="images/rita-adopt-desktop.png">
+              <source media="(min-width: 48rem)" srcset="images/rita-adopt-tablet.png">
+              <img class="img-fluid w-100 d-block rounded-4" src="images/rita-adopt-mobile.png" alt="Rita, a white kitten sitting on a sofa">
+            </picture>
+            <h3 class="animalName mt-2 mb-0 fw-bold">RITA</h3>
+            <p class="animalAge mb-0">1 year old</p>
+          </article>
+          <article class="col adoptCard">
+            <picture class="d-block">
+              <source media="(min-width: 64rem)" srcset="images/rio-adopt-desktop.png">
+              <source media="(min-width: 48rem)" srcset="images/rio-adopt-tablet.png">
+              <img class="img-fluid w-100 d-block rounded-4" src="images/rio-adopt-mobile.png" alt="Rio, a light brown puppy with an orange collar">
+            </picture>
+            <h3 class="animalName mt-2 mb-0 fw-bold">RIO</h3>
+            <p class="animalAge mb-0 fw-bold">5 months old</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <!-- I copied this footer from the Home page so all pages share the same ending -->
+    <footer class="siteFooter mx-2 mt-3 border-top mx-md-3 mt-md-4 pt-md-5 px-md-4 pb-md-3">
+      <p class="footerName mt-1 mb-0 font-monospace fw-bold">Pawsitive Future</p>
+      <small class="footerCopyright mt-3 d-block font-monospace">© 2026 Pawsitive Future.</small>
+    </footer>
+  </body>
+</html>
